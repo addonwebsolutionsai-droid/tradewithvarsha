@@ -18325,3 +18325,67 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 19.2s
+
+
+## 2026-11-30T12:03:16.766Z — 17:33 IST
+
+**Book:** WR 47.5% · realised ₹1790579
+**Miss catch-rate:** 0% (0/135)
+**Engine emit:** MASTER 15 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · DELTACORP +20.0%
+  · KITEX +20.0%
+  · INDOBORAX +19.6%
+  · OMINFRAL +19.4%
+  · HALEOSLABS +18.4%
+  · NAHARSPING +14.9%
+  · KELLTONTEC +14.6%
+  · PDSL +13.8%
+  · OMAXAUTO +13.6%
+  · HIMATSEIDE +13.1%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 31
+  · vol_already_elevated: 11
+  · extended_freshness_reject: 5
+  · not_in_universe: 1
+  · scanner_gap: 1
+  · ema_not_stacked: 2
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 42
+  · wyckoff-accumulation: 17
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 14.3h, rows 0
+  · ✓ master-setups: age 14.5h, rows 15
+  · ⚠EMPTY money-printer: age 14.5h, rows 0
+  · ✓ mtf-harmonic: age 14.5h, rows 1
+  · ✓ ichimoku-cloud: age 14.5h, rows 46
+  · ⚠EMPTY nifty-bias: age 14.5h, rows 0
+  · ✓ harmonic: age 14.5h, rows 71
+  · ✓ elliott-wave: age 14.6h, rows 24
+  · ✓ sector-rotation: age 14.3h, rows 13
+  · ✓ high-quality-setups: age 14.5h, rows 132
+  · ✓ pro-edge: age 14.3h, rows 2
+  · ✓ vp-fib: age 14.5h, rows 205
+  · ✓ miss-analysis: age -0.0h, rows 135
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · VP+FIB: 1 trades, WR 0%, avgRet -3.74%
+  · CHART-PATTERN: 1 trades, WR 100%, avgRet +1.66%
+  · WEEKLY-PICK: 1 trades, WR 100%, avgRet +20.59%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/135 caught (0%) · 15.2s
+  ✓ gainer-postmortem: 2/60 would've been caught with tuning · 0.4s
+  ✓ pattern-learner: 134 new fingerprints (store 134) · 10.0s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.3s
+  ✓ daily-core-improvise: 0 tunes applied · WR 47.5% · MASTER 15 · MP 0 · 0.0s
+  ✓ engine-health: 11 fresh · 0 stale · 3 empty · 0 missing · 0.0s
+
+**Total elapsed:** 26.1s

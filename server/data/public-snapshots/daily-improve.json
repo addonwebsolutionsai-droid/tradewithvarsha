@@ -1,13 +1,71 @@
 {
-  "generatedAt": "2026-11-29T21:45:11.324Z",
+  "generatedAt": "2026-11-30T12:03:42.824Z",
   "windowDays": 7,
-  "bookWinRate": 47.01,
-  "bookRealisedPnl": 1795230.42,
-  "perSourceStats": [],
+  "bookWinRate": 47.5,
+  "bookRealisedPnl": 1790579.31,
+  "perSourceStats": [
+    {
+      "source": "VP+FIB",
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "winRatePct": 0,
+      "avgReturnPct": -3.74,
+      "worstSymbol": "RALEGRA",
+      "repeatedLosses": 1
+    },
+    {
+      "source": "CHART-PATTERN",
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "winRatePct": 100,
+      "avgReturnPct": 1.66,
+      "worstSymbol": null,
+      "repeatedLosses": 0
+    },
+    {
+      "source": "WEEKLY-PICK",
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "winRatePct": 100,
+      "avgReturnPct": 20.59,
+      "worstSymbol": null,
+      "repeatedLosses": 0
+    }
+  ],
   "masterEmitted": 15,
   "moneyPrinterEmitted": 0,
   "missCatchRate": 0,
   "improvements": [
+    {
+      "type": "INFO",
+      "target": "VP+FIB",
+      "metric": "sample-size",
+      "from": 1,
+      "to": 5,
+      "reason": "VP+FIB: only 1 closed trades — need ≥ 5 for gate tuning",
+      "applied": false
+    },
+    {
+      "type": "INFO",
+      "target": "CHART-PATTERN",
+      "metric": "sample-size",
+      "from": 1,
+      "to": 5,
+      "reason": "CHART-PATTERN: only 1 closed trades — need ≥ 5 for gate tuning",
+      "applied": false
+    },
+    {
+      "type": "INFO",
+      "target": "WEEKLY-PICK",
+      "metric": "sample-size",
+      "from": 1,
+      "to": 5,
+      "reason": "WEEKLY-PICK: only 1 closed trades — need ≥ 5 for gate tuning",
+      "applied": false
+    },
     {
       "type": "INFO",
       "target": "MASTER",
@@ -36,5 +94,5 @@
       "applied": false
     }
   ],
-  "humanExplain": "Daily improvisation · 2026-11-29\nBook WR 47.01% · realised ₹1795230 · book ₹2792470\nMiss catch-rate 0% · MASTER 15 · Money-Printer 0\n\nPer-source stats (7d window):\n\nImprovements applied: 0 · flagged for review: 3"
+  "humanExplain": "Daily improvisation · 2026-11-30\nBook WR 47.5% · realised ₹1790579 · book ₹2803347\nMiss catch-rate 0% · MASTER 15 · Money-Printer 0\n\nPer-source stats (7d window):\n  VP+FIB               · trades   1 · WR   0% · avgRet -3.74%\n  CHART-PATTERN        · trades   1 · WR 100% · avgRet +1.66%\n  WEEKLY-PICK          · trades   1 · WR 100% · avgRet +20.59%\n\nImprovements applied: 0 · flagged for review: 6"
 }
