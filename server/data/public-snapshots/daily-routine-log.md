@@ -18713,3 +18713,69 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 2 fresh · 11 stale · 1 empty · 0 missing · 0.0s
 
 **Total elapsed:** 21.0s
+
+
+## 2026-12-03T00:52:10.806Z — 06:22 IST
+
+**Book:** WR 47.15% · realised ₹1776076
+**Miss catch-rate:** 0% (0/63)
+**Engine emit:** MASTER 1 · Money-Printer 1
+
+### Top misses today (10-20% movers we didn't catch)
+  · HEG +19.6%
+  · THOMASCOTT +17.9%
+  · DREAMFOLKS +15.5%
+  · AMBALALSA +15.4%
+  · SUKHJITS +14.5%
+  · HEGAM +13.6%
+  · INDNIPPON +11.9%
+  · AONESTEELS +11.0%
+  · MACPOWER +11.0%
+  · HALEOSLABS +10.6%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 24
+  · ema_not_stacked: 14
+  · scanner_gap: 1
+  · not_in_universe: 3
+  · extended_freshness_reject: 4
+  · vol_already_elevated: 1
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 36
+  · wyckoff-accumulation: 8
+  · vcp: 7
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 13.1h, rows 0
+  · ✓ master-setups: age 13.3h, rows 1
+  · ✓ money-printer: age 13.3h, rows 1
+  · ✓ mtf-harmonic: age 13.3h, rows 2
+  · ✓ ichimoku-cloud: age 13.3h, rows 53
+  · ⚠EMPTY nifty-bias: age 13.3h, rows 0
+  · ✓ harmonic: age 13.3h, rows 92
+  · ✓ elliott-wave: age 13.4h, rows 30
+  · ✓ sector-rotation: age 13.1h, rows 13
+  · ✓ high-quality-setups: age 13.3h, rows 132
+  · ✓ pro-edge: age 13.1h, rows 2
+  · ✓ vp-fib: age 13.3h, rows 210
+  · ✓ miss-analysis: age -0.0h, rows 63
+  · ✓ gainer-postmortem: age -0.0h, rows 54
+
+### Per-source WR (last 7d closed trades)
+  · CHART-PATTERN: 2 trades, WR 50%, avgRet -0.59%
+  · ICHIMOKU: 1 trades, WR 100%, avgRet +8.01%
+  · VP+FIB: 1 trades, WR 0%, avgRet -9.79%
+  · WEEKLY-PICK: 1 trades, WR 100%, avgRet +20.59%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/63 caught (0%) · 7.9s
+  ✓ gainer-postmortem: 1/54 would've been caught with tuning · 0.1s
+  ✓ pattern-learner: 51 new fingerprints (store 51) · 3.5s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.2s
+  ✓ daily-core-improvise: 0 tunes applied · WR 47.15% · MASTER 1 · MP 1 · 0.0s
+  ✓ engine-health: 12 fresh · 0 stale · 2 empty · 0 missing · 0.0s
+
+**Total elapsed:** 11.8s
