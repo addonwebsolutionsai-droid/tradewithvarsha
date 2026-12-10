@@ -20074,3 +20074,63 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 3 fresh · 11 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 15.5s
+
+
+## 2026-12-10T17:07:03.340Z — 22:37 IST
+
+**Book:** WR 47.2% · realised ₹1785169
+**Miss catch-rate:** 0% (0/54)
+**Engine emit:** MASTER 1 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · ENCUBE +51.7%
+  · HPL +20.0%
+  · ABMKNO +19.9%
+  · BEARDSELL +19.1%
+  · HIMATSEIDE +15.5%
+  · SHRIKRISH +15.3%
+  · CHEMPLASTS +13.0%
+  · CMLL +12.3%
+  · BUILDPRO +11.2%
+  · PBMPOLY +10.5%
+
+### Why we missed them (postmortem)
+  · not_in_universe: 1
+  · not_coil_pattern: 24
+  · rule_fired_but_not_emitted: 4
+  · extended_freshness_reject: 2
+  · vol_already_elevated: 13
+  · scanner_gap: 1
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 34
+  · wyckoff-accumulation: 16
+  · vcp: 3
+
+### Engine health
+  · ⚠STALE trading-journal: age 40.9h, rows 0
+  · ⚠STALE master-setups: age 41.0h, rows 1
+  · ⚠STALE money-printer: age 41.0h, rows 0
+  · ⚠STALE mtf-harmonic: age 41.0h, rows 1
+  · ⚠STALE ichimoku-cloud: age 41.0h, rows 57
+  · ⚠STALE nifty-bias: age 41.0h, rows 0
+  · ⚠STALE harmonic: age 41.1h, rows 71
+  · ⚠STALE elliott-wave: age 41.2h, rows 14
+  · ⚠STALE sector-rotation: age 40.9h, rows 13
+  · ⚠STALE high-quality-setups: age 41.0h, rows 140
+  · ⚠STALE pro-edge: age 24.7h, rows 3
+  · ⚠STALE vp-fib: age 41.0h, rows 209
+  · ✓ miss-analysis: age -0.0h, rows 54
+  · ✓ gainer-postmortem: age -0.0h, rows 54
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/54 caught (0%) · 14.4s
+  ✓ gainer-postmortem: 4/54 would've been caught with tuning · 0.2s
+  ✓ pattern-learner: 53 new fingerprints (store 53) · 3.7s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.2s
+  ✓ daily-core-improvise: 0 tunes applied · WR 47.2% · MASTER 1 · MP 0 · 0.0s
+  ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
+
+**Total elapsed:** 18.6s
