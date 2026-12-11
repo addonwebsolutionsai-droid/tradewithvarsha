@@ -1,13 +1,52 @@
 {
-  "generatedAt": "2026-12-11T06:39:38.157Z",
+  "generatedAt": "2026-12-11T18:32:08.080Z",
   "windowDays": 7,
-  "bookWinRate": 47.2,
-  "bookRealisedPnl": 1785169.27,
-  "perSourceStats": [],
+  "bookWinRate": 47.24,
+  "bookRealisedPnl": 1795392.95,
+  "perSourceStats": [
+    {
+      "source": "ICHIMOKU",
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "winRatePct": 100,
+      "avgReturnPct": 1.21,
+      "worstSymbol": null,
+      "repeatedLosses": 0
+    },
+    {
+      "source": "VP+FIB",
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "winRatePct": 0,
+      "avgReturnPct": -10.83,
+      "worstSymbol": "COMCL",
+      "repeatedLosses": 1
+    }
+  ],
   "masterEmitted": 1,
   "moneyPrinterEmitted": 0,
   "missCatchRate": 0,
   "improvements": [
+    {
+      "type": "INFO",
+      "target": "ICHIMOKU",
+      "metric": "sample-size",
+      "from": 1,
+      "to": 5,
+      "reason": "ICHIMOKU: only 1 closed trades — need ≥ 5 for gate tuning",
+      "applied": false
+    },
+    {
+      "type": "INFO",
+      "target": "VP+FIB",
+      "metric": "sample-size",
+      "from": 1,
+      "to": 5,
+      "reason": "VP+FIB: only 1 closed trades — need ≥ 5 for gate tuning",
+      "applied": false
+    },
     {
       "type": "INFO",
       "target": "MASTER",
@@ -36,5 +75,5 @@
       "applied": false
     }
   ],
-  "humanExplain": "Daily improvisation · 2026-12-11\nBook WR 47.2% · realised ₹1785169 · book ₹2811502\nMiss catch-rate 0% · MASTER 1 · Money-Printer 0\n\nPer-source stats (7d window):\n\nImprovements applied: 0 · flagged for review: 3"
+  "humanExplain": "Daily improvisation · 2026-12-11\nBook WR 47.24% · realised ₹1795393 · book ₹2820593\nMiss catch-rate 0% · MASTER 1 · Money-Printer 0\n\nPer-source stats (7d window):\n  ICHIMOKU             · trades   1 · WR 100% · avgRet +1.21%\n  VP+FIB               · trades   1 · WR   0% · avgRet -10.83%\n\nImprovements applied: 0 · flagged for review: 5"
 }
