@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-11T23:48:58.885Z",
+  "generatedAt": "2026-12-12T06:00:19.777Z",
   "totalGainers": 41,
   "caughtCount": 2,
   "wouldHaveCaughtCount": 8,
   "patternBreakdown": {
     "vcp": 9,
-    "unknown": 19,
-    "wyckoff-accumulation": 10
+    "unknown": 18,
+    "wyckoff-accumulation": 9
   },
   "topMissReasons": {
-    "not_in_universe": 3,
+    "not_in_universe": 5,
     "rule_fired_but_not_emitted": 8,
-    "not_coil_pattern": 14,
+    "not_coil_pattern": 13,
     "vol_already_elevated": 2,
-    "extended_freshness_reject": 2,
+    "extended_freshness_reject": 1,
     "ema_not_stacked": 9,
     "scanner_gap": 1
   },
@@ -133,10 +133,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "unknown",
+      "patternDetected": "no-data",
       "preMoveFeatures": null,
-      "missReason": "Too wide a range (BB-w 17.89%) — not a coil setup. Pattern was momentum-driven, not pre-breakout.",
-      "recommendation": "Add momentum-style scanner: ret5d > 10% + vol > 2× + RSI > 60 firing"
+      "missReason": "Not in scanner universe (no candle history available)",
+      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
     },
     {
       "symbol": "HIKAL",
@@ -240,10 +240,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "wyckoff-accumulation",
+      "patternDetected": "no-data",
       "preMoveFeatures": null,
-      "missReason": "Stock was already extended (5d -9.56%, 20d -0.97%) — hit our freshness reject",
-      "recommendation": "For wave-2 continuation candidates, extend wave2 scanner to micro/small caps"
+      "missReason": "Not in scanner universe (no candle history available)",
+      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
     },
     {
       "symbol": "ORICONENT",
