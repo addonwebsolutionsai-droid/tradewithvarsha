@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-13T04:46:52.118Z",
+  "generatedAt": "2026-12-13T16:26:18.545Z",
   "totalGainers": 41,
   "caughtCount": 3,
   "wouldHaveCaughtCount": 8,
   "patternBreakdown": {
-    "unknown": 26,
-    "wyckoff-accumulation": 10,
+    "unknown": 25,
+    "wyckoff-accumulation": 9,
     "vcp": 2
   },
   "topMissReasons": {
-    "not_in_universe": 3,
+    "not_in_universe": 5,
     "rule_fired_but_not_emitted": 8,
-    "not_coil_pattern": 16,
+    "not_coil_pattern": 15,
     "vol_already_elevated": 6,
-    "ema_not_stacked": 2,
-    "extended_freshness_reject": 3
+    "extended_freshness_reject": 3,
+    "ema_not_stacked": 1
   },
   "rows": [
     {
@@ -132,10 +132,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "unknown",
+      "patternDetected": "no-data",
       "preMoveFeatures": null,
-      "missReason": "Too wide a range (BB-w 26.55%) — not a coil setup. Pattern was momentum-driven, not pre-breakout.",
-      "recommendation": "Add momentum-style scanner: ret5d > 10% + vol > 2× + RSI > 60 firing"
+      "missReason": "Not in scanner universe (no candle history available)",
+      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
     },
     {
       "symbol": "HIKAL",
@@ -239,10 +239,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "wyckoff-accumulation",
+      "patternDetected": "no-data",
       "preMoveFeatures": null,
-      "missReason": "EMA stack not bullish (9 < 21 or below 50) — moved despite weak trend structure",
-      "recommendation": "Add news/insider scanner OR loosen EMA stack requirement for small caps"
+      "missReason": "Not in scanner universe (no candle history available)",
+      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
     },
     {
       "symbol": "ORICONENT",
