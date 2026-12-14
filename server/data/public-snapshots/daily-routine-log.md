@@ -20766,3 +20766,67 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 10.2s
+
+
+## 2026-12-14T03:54:52.182Z — 09:24 IST
+
+**Book:** WR 47.24% · realised ₹1795579
+**Miss catch-rate:** 0% (0/42)
+**Engine emit:** MASTER 1 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SKCIL +20.0%
+  · TMCINDIA +19.9%
+  · BANCOINDIA +14.7%
+  · HPL +14.1%
+  · SGRL +13.3%
+  · FAZE3Q +12.9%
+  · SWIGGY +12.7%
+  · ZETWERK +11.8%
+  · HIKAL +11.2%
+  · DCW +10.1%
+
+### Why we missed them (postmortem)
+  · not_in_universe: 5
+  · rule_fired_but_not_emitted: 7
+  · not_coil_pattern: 12
+  · vol_already_elevated: 7
+  · ema_not_stacked: 3
+  · extended_freshness_reject: 4
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 25
+  · wyckoff-accumulation: 9
+  · vcp: 2
+
+### Engine health
+  · ⚠STALE trading-journal: age 45.4h, rows 0
+  · ⚠STALE master-setups: age 45.5h, rows 1
+  · ⚠STALE money-printer: age 45.5h, rows 0
+  · ⚠STALE mtf-harmonic: age 45.5h, rows 0
+  · ⚠STALE ichimoku-cloud: age 45.5h, rows 40
+  · ⚠STALE nifty-bias: age 45.5h, rows 0
+  · ⚠STALE harmonic: age 45.6h, rows 74
+  · ⚠STALE elliott-wave: age 45.6h, rows 25
+  · ⚠STALE sector-rotation: age 45.4h, rows 13
+  · ⚠STALE high-quality-setups: age 45.5h, rows 133
+  · ⚠STALE pro-edge: age 45.4h, rows 1
+  · ⚠STALE vp-fib: age 45.5h, rows 210
+  · ✓ miss-analysis: age -0.0h, rows 42
+  · ✓ gainer-postmortem: age -0.0h, rows 41
+
+### Per-source WR (last 7d closed trades)
+  · ICHIMOKU: 1 trades, WR 100%, avgRet +1.21%
+  · VP+FIB: 1 trades, WR 0%, avgRet -10.83%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/42 caught (0%) · 9.7s
+  ✓ gainer-postmortem: 7/41 would've been caught with tuning · 0.2s
+  ✓ pattern-learner: 36 new fingerprints (store 36) · 2.6s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.3s
+  ✓ daily-core-improvise: 0 tunes applied · WR 47.24% · MASTER 1 · MP 0 · 0.0s
+  ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
+
+**Total elapsed:** 12.8s
