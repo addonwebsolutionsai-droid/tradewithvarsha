@@ -20830,3 +20830,67 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 12.8s
+
+
+## 2026-12-14T17:50:50.941Z — 23:20 IST
+
+**Book:** WR 47.24% · realised ₹1795579
+**Miss catch-rate:** 0% (0/67)
+**Engine emit:** MASTER 1 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · MODTHREAD +20.0%
+  · SKCIL +20.0%
+  · LAXMICOT +19.9%
+  · TECILCHEM +19.9%
+  · BIGBLOC +18.4%
+  · SUDARSHAN +17.9%
+  · MIRZAINT +17.0%
+  · AGRITECH +13.3%
+  · IVALUE +13.1%
+  · ADFFOODS +13.0%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 27
+  · not_in_universe: 1
+  · rule_fired_but_not_emitted: 9
+  · extended_freshness_reject: 4
+  · vol_already_elevated: 5
+  · ema_not_stacked: 4
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 45
+  · wyckoff-accumulation: 12
+  · vcp: 2
+
+### Engine health
+  · ⚠STALE trading-journal: age 59.3h, rows 0
+  · ⚠STALE master-setups: age 59.5h, rows 1
+  · ⚠STALE money-printer: age 59.5h, rows 0
+  · ⚠STALE mtf-harmonic: age 59.5h, rows 0
+  · ⚠STALE ichimoku-cloud: age 59.5h, rows 40
+  · ⚠STALE nifty-bias: age 59.5h, rows 0
+  · ⚠STALE harmonic: age 59.5h, rows 74
+  · ⚠STALE elliott-wave: age 59.6h, rows 25
+  · ⚠STALE sector-rotation: age 59.3h, rows 13
+  · ⚠STALE high-quality-setups: age 59.5h, rows 133
+  · ⚠STALE pro-edge: age 59.3h, rows 1
+  · ⚠STALE vp-fib: age 59.5h, rows 210
+  · ✓ miss-analysis: age -0.0h, rows 67
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · ICHIMOKU: 1 trades, WR 100%, avgRet +1.21%
+  · VP+FIB: 1 trades, WR 0%, avgRet -10.83%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/67 caught (0%) · 20.7s
+  ✓ gainer-postmortem: 9/60 would've been caught with tuning · 0.2s
+  ✓ pattern-learner: 66 new fingerprints (store 66) · 4.6s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.1s
+  ✓ daily-core-improvise: 0 tunes applied · WR 47.24% · MASTER 1 · MP 0 · 0.0s
+  ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
+
+**Total elapsed:** 25.7s
