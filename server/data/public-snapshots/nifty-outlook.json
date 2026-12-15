@@ -1,17 +1,37 @@
 {
-  "generatedAt": "2026-12-14T18:55:48.373Z",
-  "status": "NO_DATA",
-  "note": "NIFTY foresight engine returned null — likely one of: (a) option-chain fetch from NSE returned no expiries (rate-limited or 404), (b) NIFTY daily candles < 60 (Yahoo NIFTY key mismatch or Angel session down). Next tick (~5 min) will retry. See engine logs for the specific line that fired.",
-  "spot": 0,
-  "direction": "NEUTRAL",
+  "generatedAt": "2026-12-15T10:34:36.846Z",
+  "status": "OK_FROM_BIAS_COMPOSER",
+  "spot": 25900.599609375,
+  "direction": "BEARISH",
   "confidence": "LOW",
+  "netScore": -15,
   "bullScore": 0,
-  "bearScore": 0,
-  "netScore": 0,
+  "bearScore": 15,
   "sessionState": "MARKET_CLOSED",
-  "tradePlan": null,
-  "reasoning": {},
-  "smartMoneyLevel": 0,
-  "smartMoneyDirection": "NEUTRAL",
-  "playbookDetected": []
+  "tradePlan": {
+    "action": "BUY NIFTY 25850 PE",
+    "instrument": "NIFTY 25850 PE",
+    "entry": 115.3,
+    "stopLoss": 80.71,
+    "target1": 161.42,
+    "target2": 207.54,
+    "spotEntry": 25900.599609375,
+    "spotSL": 26159.61,
+    "spotT1": 25641.59,
+    "spotT2": 25382.59,
+    "expectedMoveDays": 5,
+    "reason": "BEARISH composite (LONG-HORIZON BEAR)"
+  },
+  "reasoning": {
+    "OI-BUILDUP": "NEUTRAL · PCR 1.23 · max-pain 25900 (-0.00%) · flows 3↑ 3↓",
+    "LONG-HORIZON": "BEAR · nearest ↑ — (+—) · ↓ 24774 (-1126) · 0↑ 3↓ waypoints",
+    "TREND-5D": "NEUTRAL · -0.13%"
+  },
+  "smartMoneyLevel": 25900,
+  "smartMoneyDirection": "BEARISH",
+  "playbookDetected": [
+    "LONG-HORIZON-BEAR"
+  ],
+  "composedFallback": true,
+  "note": "Composed by niftyBiasComposer.ts — foresight engine returned no data (NSE option-chain likely 404 from GH IPs). This synthesis uses OI-buildup + long-horizon + trend so /nifty-outlook renders a live call."
 }
