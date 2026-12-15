@@ -20894,3 +20894,67 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 25.7s
+
+
+## 2026-12-15T02:25:15.284Z — 07:55 IST
+
+**Book:** WR 47.24% · realised ₹1795579
+**Miss catch-rate:** 0% (0/70)
+**Engine emit:** MASTER 1 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · MODTHREAD +20.0%
+  · SKCIL +20.0%
+  · LAXMICOT +19.9%
+  · TECILCHEM +19.9%
+  · BIGBLOC +18.4%
+  · SUDARSHAN +17.9%
+  · MIRZAINT +17.0%
+  · AGRITECH +13.3%
+  · IVALUE +13.1%
+  · ADFFOODS +13.0%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 24
+  · not_in_universe: 1
+  · ema_not_stacked: 10
+  · rule_fired_but_not_emitted: 9
+  · extended_freshness_reject: 2
+  · scanner_gap: 2
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 38
+  · wyckoff-accumulation: 16
+  · vcp: 5
+
+### Engine health
+  · ⚠STALE trading-journal: age 67.9h, rows 0
+  · ⚠STALE master-setups: age 68.0h, rows 1
+  · ⚠STALE money-printer: age 68.0h, rows 0
+  · ⚠STALE mtf-harmonic: age 68.0h, rows 0
+  · ⚠STALE ichimoku-cloud: age 68.0h, rows 40
+  · ⚠STALE nifty-bias: age 68.0h, rows 0
+  · ⚠STALE harmonic: age 68.1h, rows 74
+  · ⚠STALE elliott-wave: age 68.1h, rows 25
+  · ⚠STALE sector-rotation: age 67.9h, rows 13
+  · ⚠STALE high-quality-setups: age 68.0h, rows 133
+  · ✓ pro-edge: age 7.5h, rows 2
+  · ⚠STALE vp-fib: age 68.0h, rows 210
+  · ✓ miss-analysis: age -0.0h, rows 70
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · ICHIMOKU: 1 trades, WR 100%, avgRet +1.21%
+  · VP+FIB: 1 trades, WR 0%, avgRet -10.83%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/70 caught (0%) · 12.4s
+  ✓ gainer-postmortem: 9/60 would've been caught with tuning · 0.2s
+  ✓ pattern-learner: 65 new fingerprints (store 65) · 4.4s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.3s
+  ✓ daily-core-improvise: 0 tunes applied · WR 47.24% · MASTER 1 · MP 0 · 0.0s
+  ✓ engine-health: 3 fresh · 11 stale · 0 empty · 0 missing · 0.0s
+
+**Total elapsed:** 17.3s
