@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T10:27:51.804Z",
-  "spot": 25900.599609375,
+  "generatedAt": "2026-12-16T06:14:56.876Z",
+  "spot": 25776.900390625,
   "compositeBias": "NEUTRAL",
   "confidence": "LOW",
   "bullTfCount": 0,
-  "bearTfCount": 0,
-  "agreementScore": 0,
+  "bearTfCount": 1,
+  "agreementScore": 100,
   "timeframes": [
     {
       "tf": "1D",
@@ -19,29 +19,66 @@
         "lvn": [
           24821.67865234375
         ],
-        "ibH": 26047.150390625,
-        "ibL": 25904.75,
-        "totalVolume": 93888900
+        "ibH": 25980.75,
+        "ibL": 25834.349609375,
+        "totalVolume": 93707300
       },
-      "signals": []
+      "signals": [
+        {
+          "setup": "HVN_REJECT_DOWN",
+          "side": "BEARISH",
+          "strength": 60,
+          "entry": 25776.900390625,
+          "stopLoss": 26020.961396484374,
+          "target1": 24066.88486328125,
+          "target2": 22347.63234375,
+          "target3": 22191.882273995536,
+          "keyLevel": 25911.93634765625,
+          "reason": "Rejection at HVN 25911.94 — institutions defending upper node"
+        },
+        {
+          "setup": "IB_BREAK_DOWN",
+          "side": "BEARISH",
+          "strength": 55,
+          "entry": 25776.900390625,
+          "stopLoss": 25958.94966517857,
+          "target1": 25309.65018136161,
+          "target2": 24842.399972098214,
+          "target3": 24219.39969308036,
+          "keyLevel": 25834.349609375,
+          "reason": "IB low 25834.35 broken decisively — trend-day signature"
+        }
+      ]
     }
   ],
-  "strongestSetup": null,
+  "strongestSetup": {
+    "tf": "1D",
+    "setup": "HVN_REJECT_DOWN",
+    "side": "BEARISH",
+    "strength": 60,
+    "reason": "Rejection at HVN 25911.94 — institutions defending upper node",
+    "entry": 25776.900390625,
+    "stopLoss": 26020.961396484374,
+    "target1": 24066.88486328125,
+    "target2": 22347.63234375,
+    "target3": 22191.882273995536,
+    "keyLevel": 25911.93634765625
+  },
   "tradeRecommendation": {
     "side": "WAIT",
     "instrument": "NIFTY SPOT (reference)",
-    "optionStrike": 25900,
+    "optionStrike": 25800,
     "optionType": null,
-    "entry": 25900.6,
-    "stopLoss": 25900.6,
-    "target1": 25900.6,
-    "target2": 25900.6,
-    "target3": 25900.6,
-    "entryDate": "2026-12-15",
-    "target1Date": "2026-12-16",
-    "target2Date": "2026-12-17",
-    "target3Date": "2026-12-18",
-    "slDate": "2026-12-18",
+    "entry": 25776.9,
+    "stopLoss": 25776.9,
+    "target1": 25776.9,
+    "target2": 25776.9,
+    "target3": 25776.9,
+    "entryDate": "2026-12-16",
+    "target1Date": "2026-12-17",
+    "target2Date": "2026-12-18",
+    "target3Date": "2026-12-21",
+    "slDate": "2026-12-21",
     "rationale": "No decisive Volume Profile setup — wait for cleaner rejection or breakout."
   }
 }
