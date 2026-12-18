@@ -1,38 +1,44 @@
 {
-  "generatedAt": "2026-12-18T09:37:15.641Z",
-  "spot": 25765.7,
-  "direction": "NEUTRAL",
+  "generatedAt": "2026-12-18T09:46:35.130Z",
+  "spot": 25805.05078125,
+  "direction": "BEARISH",
   "confidence": "LOW",
-  "netScore": 0,
+  "netScore": -15,
   "bullScore": 0,
-  "bearScore": 0,
+  "bearScore": 15,
   "sources": [
     {
       "name": "OI-BUILDUP",
       "vote": "NEUTRAL",
       "weight": 25,
-      "detail": "PCR 0.97 · max-pain 25750 (-0.06%) · flows 3↑ 3↓"
+      "detail": "PCR 0.96 · max-pain 25750 (-0.21%) · flows 3↑ 3↓"
     },
     {
       "name": "LONG-HORIZON",
-      "vote": "NEUTRAL",
+      "vote": "BEAR",
       "weight": 15,
-      "detail": "nearest ↑ — (+—) · ↓ — (-—) · 0↑ 0↓ waypoints"
+      "detail": "nearest ↑ — (+—) · ↓ 24774 (-1031) · 0↑ 3↓ waypoints"
+    },
+    {
+      "name": "TREND-5D",
+      "vote": "NEUTRAL",
+      "weight": 0,
+      "detail": "-0.45%"
     }
   ],
   "tradePlan": {
-    "action": "BUY NIFTY 25700 PE",
-    "instrument": "NIFTY 25700 PE",
-    "entry": 135.85,
-    "stopLoss": 95.09,
-    "target1": 190.19,
-    "target2": 244.53,
-    "spotEntry": 25765.7,
-    "spotSL": 26023.36,
-    "spotT1": 25508.04,
-    "spotT2": 25250.39,
+    "action": "BUY NIFTY 25750 PE",
+    "instrument": "NIFTY 25750 PE",
+    "entry": 104,
+    "stopLoss": 72.8,
+    "target1": 145.6,
+    "target2": 187.2,
+    "spotEntry": 25805.05078125,
+    "spotSL": 26063.1,
+    "spotT1": 25547,
+    "spotT2": 25288.95,
     "expectedMoveDays": 5,
-    "reason": "NEUTRAL composite ()"
+    "reason": "BEARISH composite (LONG-HORIZON BEAR)"
   },
-  "humanExplain": "NIFTY BIAS: NEUTRAL · LOW confidence · net +0\nSpot: ₹25765.70   Bull score: 0   Bear score: 0\n\nSource votes:\n  ⚪ OI-BUILDUP (+25) — PCR 0.97 · max-pain 25750 (-0.06%) · flows 3↑ 3↓\n  ⚪ LONG-HORIZON (+15) — nearest ↑ — (+—) · ↓ — (-—) · 0↑ 0↓ waypoints\n\nTrade: BUY NIFTY 25700 PE @ ₹135.85\nSL ₹95.09 · T1 ₹190.19 · T2 ₹244.53\nSpot band: entry ₹25765.7 · T1 ₹25508.04 · T2 ₹25250.39 · SL ₹26023.36"
+  "humanExplain": "NIFTY BIAS: BEARISH · LOW confidence · net -15\nSpot: ₹25805.05   Bull score: 0   Bear score: 15\n\nSource votes:\n  ⚪ OI-BUILDUP (+25) — PCR 0.96 · max-pain 25750 (-0.21%) · flows 3↑ 3↓\n  🔴 LONG-HORIZON (+15) — nearest ↑ — (+—) · ↓ 24774 (-1031) · 0↑ 3↓ waypoints\n  ⚪ TREND-5D (+0) — -0.45%\n\nTrade: BUY NIFTY 25750 PE @ ₹104\nSL ₹72.8 · T1 ₹145.6 · T2 ₹187.2\nSpot band: entry ₹25805.05078125 · T1 ₹25547 · T2 ₹25288.95 · SL ₹26063.1"
 }
