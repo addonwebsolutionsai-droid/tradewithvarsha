@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T17:59:36.789Z",
-  "totalGainers": 93,
+  "generatedAt": "2026-12-18T08:37:18.238Z",
+  "totalGainers": 98,
   "caughtCount": 0,
-  "missedCount": 93,
+  "missedCount": 98,
   "catchRate": 0,
   "rows": [
     {
@@ -59,7 +59,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=13.8% > 6% threshold"
       ]
     },
     {
@@ -117,7 +117,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Volume too low: 5d/20d=0.39× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -174,7 +174,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=11.1% > 6% threshold"
       ]
     },
     {
@@ -231,7 +231,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=18.4% > 6% threshold"
       ]
     },
     {
@@ -250,7 +250,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=14.9% > 6% threshold",
+        "Pre-breakout filter rejected: prior-day |ret20d|=26.3% > 25% threshold"
       ]
     },
     {
@@ -269,7 +270,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=9.7% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=19.9% > 6% threshold"
       ]
     },
     {
@@ -288,7 +289,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=19.8% > 6% threshold"
       ]
     },
     {
@@ -307,7 +308,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=-6.4% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=-6.4% > 6% threshold",
+        "Volume too low: 5d/20d=0.71× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -326,7 +328,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=8.8% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=21.1% > 6% threshold"
       ]
     },
     {
@@ -364,8 +366,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=-7.9% > 6% threshold",
-        "Volume too low: 5d/20d=0.81× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.79× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -385,7 +386,7 @@
       },
       "diagnosis": [
         "Pre-breakout filter rejected: prior-day |ret5d|=-6.6% > 6% threshold",
-        "Volume too low: 5d/20d=0.96× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.80× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -404,7 +405,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=12.2% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=22.8% > 6% threshold",
+        "Pre-breakout filter rejected: prior-day |ret20d|=38.6% > 25% threshold"
       ]
     },
     {
@@ -462,7 +464,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=-8.0% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=-8.0% > 6% threshold",
+        "Volume too low: 5d/20d=0.88× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -519,7 +522,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=6.1% > 6% threshold"
       ]
     },
     {
@@ -539,7 +542,7 @@
       },
       "diagnosis": [
         "Pre-breakout filter rejected: prior-day |ret5d|=-7.3% > 6% threshold",
-        "Volume too low: 5d/20d=0.90× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.82× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -558,12 +561,31 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Insufficient candle history (likely not in scanner universe)"
+        "Volume too low: 5d/20d=0.74× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
       "symbol": "SYSTMTXC",
       "gainPct": 9.35,
+      "caught": false,
+      "caughtBy": {
+        "Weekly": false,
+        "PreMove": false,
+        "Daily": false,
+        "FnoFut": false,
+        "UltraPicks": false,
+        "SmartMoney": false,
+        "PROEdge": false,
+        "OldWeekly": false,
+        "OptionsPro": false
+      },
+      "diagnosis": [
+        "Passed all filters but no engine flagged it — possible conviction floor too high"
+      ]
+    },
+    {
+      "symbol": "HONASA",
+      "gainPct": 9.21,
       "caught": false,
       "caughtBy": {
         "Weekly": false,
@@ -634,7 +656,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=7.0% > 6% threshold"
       ]
     },
     {
@@ -653,7 +675,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=25.0% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=32.1% > 6% threshold",
+        "Pre-breakout filter rejected: prior-day |ret20d|=28.8% > 25% threshold"
       ]
     },
     {
@@ -691,8 +714,27 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=6.7% > 6% threshold",
-        "Pre-breakout filter rejected: prior-day |ret20d|=50.1% > 25% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=15.5% > 6% threshold",
+        "Pre-breakout filter rejected: prior-day |ret20d|=56.2% > 25% threshold"
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "gainPct": 8.23,
+      "caught": false,
+      "caughtBy": {
+        "Weekly": false,
+        "PreMove": false,
+        "Daily": false,
+        "FnoFut": false,
+        "UltraPicks": false,
+        "SmartMoney": false,
+        "PROEdge": false,
+        "OldWeekly": false,
+        "OptionsPro": false
+      },
+      "diagnosis": [
+        "Passed all filters but no engine flagged it — possible conviction floor too high"
       ]
     },
     {
@@ -711,7 +753,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=-8.7% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret20d|=31.7% > 25% threshold",
+        "Volume too low: 5d/20d=0.86× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -730,7 +773,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=-9.4% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=-9.4% > 6% threshold",
+        "Volume too low: 5d/20d=0.75× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -749,7 +793,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=9.2% > 6% threshold"
       ]
     },
     {
@@ -787,7 +831,26 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.89× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.91× (need ≥1.3 for fno-futures pass)"
+      ]
+    },
+    {
+      "symbol": "GRAPHITE",
+      "gainPct": 7.7,
+      "caught": false,
+      "caughtBy": {
+        "Weekly": false,
+        "PreMove": false,
+        "Daily": false,
+        "FnoFut": false,
+        "UltraPicks": false,
+        "SmartMoney": false,
+        "PROEdge": false,
+        "OldWeekly": false,
+        "OptionsPro": false
+      },
+      "diagnosis": [
+        "Passed all filters but no engine flagged it — possible conviction floor too high"
       ]
     },
     {
@@ -825,7 +888,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=10.1% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=19.8% > 6% threshold"
       ]
     },
     {
@@ -844,7 +907,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=-7.2% > 6% threshold"
+        "Passed all filters but no engine flagged it — possible conviction floor too high"
       ]
     },
     {
@@ -869,6 +932,25 @@
     {
       "symbol": "SAREGAMA",
       "gainPct": 7.42,
+      "caught": false,
+      "caughtBy": {
+        "Weekly": false,
+        "PreMove": false,
+        "Daily": false,
+        "FnoFut": false,
+        "UltraPicks": false,
+        "SmartMoney": false,
+        "PROEdge": false,
+        "OldWeekly": false,
+        "OptionsPro": false
+      },
+      "diagnosis": [
+        "Passed all filters but no engine flagged it — possible conviction floor too high"
+      ]
+    },
+    {
+      "symbol": "NATCOPHARM",
+      "gainPct": 7.33,
       "caught": false,
       "caughtBy": {
         "Weekly": false,
@@ -920,7 +1002,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.77× (need ≥1.3 for fno-futures pass)"
+        "Pre-breakout filter rejected: prior-day |ret5d|=8.7% > 6% threshold",
+        "Volume too low: 5d/20d=0.80× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -939,7 +1022,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.76× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.83× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -959,7 +1042,7 @@
       },
       "diagnosis": [
         "Pre-breakout filter rejected: prior-day |ret5d|=-8.7% > 6% threshold",
-        "Volume too low: 5d/20d=0.79× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.95× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -978,8 +1061,9 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret20d|=32.9% > 25% threshold",
-        "Volume too low: 5d/20d=0.44× (need ≥1.3 for fno-futures pass)"
+        "Pre-breakout filter rejected: prior-day |ret5d|=11.0% > 6% threshold",
+        "Pre-breakout filter rejected: prior-day |ret20d|=44.2% > 25% threshold",
+        "Volume too low: 5d/20d=0.45× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1017,7 +1101,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=7.0% > 6% threshold"
       ]
     },
     {
@@ -1055,7 +1139,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.55× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.94× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1074,7 +1158,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.81× (need ≥1.3 for fno-futures pass)"
+        "Pre-breakout filter rejected: prior-day |ret5d|=7.7% > 6% threshold"
       ]
     },
     {
@@ -1112,7 +1196,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Volume too low: 5d/20d=0.64× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1150,8 +1234,9 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=10.6% > 6% threshold",
-        "Volume too low: 5d/20d=0.97× (need ≥1.3 for fno-futures pass)"
+        "Pre-breakout filter rejected: prior-day |ret5d|=16.7% > 6% threshold",
+        "Pre-breakout filter rejected: prior-day |ret20d|=31.9% > 25% threshold",
+        "Volume too low: 5d/20d=0.98× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1170,12 +1255,31 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.70× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.88× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
       "symbol": "ZYDUSLIFE",
       "gainPct": 6.41,
+      "caught": false,
+      "caughtBy": {
+        "Weekly": false,
+        "PreMove": false,
+        "Daily": false,
+        "FnoFut": false,
+        "UltraPicks": false,
+        "SmartMoney": false,
+        "PROEdge": false,
+        "OldWeekly": false,
+        "OptionsPro": false
+      },
+      "diagnosis": [
+        "Pre-breakout filter rejected: prior-day |ret5d|=6.3% > 6% threshold"
+      ]
+    },
+    {
+      "symbol": "GREENPLY",
+      "gainPct": 6.36,
       "caught": false,
       "caughtBy": {
         "Weekly": false,
@@ -1227,7 +1331,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Volume too low: 5d/20d=0.81× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1246,7 +1350,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Volume too low: 5d/20d=0.65× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1265,7 +1369,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.61× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.54× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1284,7 +1388,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=7.6% > 6% threshold"
       ]
     },
     {
@@ -1303,7 +1407,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=-6.7% > 6% threshold"
+        "Passed all filters but no engine flagged it — possible conviction floor too high"
       ]
     },
     {
@@ -1342,7 +1446,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.75× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.76× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1361,7 +1465,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.67× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.49× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1380,26 +1484,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.51× (need ≥1.3 for fno-futures pass)"
-      ]
-    },
-    {
-      "symbol": "HONASA",
-      "gainPct": 5.87,
-      "caught": false,
-      "caughtBy": {
-        "Weekly": false,
-        "PreMove": false,
-        "Daily": false,
-        "FnoFut": false,
-        "UltraPicks": false,
-        "SmartMoney": false,
-        "PROEdge": false,
-        "OldWeekly": false,
-        "OptionsPro": false
-      },
-      "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Volume too low: 5d/20d=0.42× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1418,7 +1503,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.31× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.22× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1494,7 +1579,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=12.1% > 6% threshold"
       ]
     },
     {
@@ -1517,6 +1602,25 @@
       ]
     },
     {
+      "symbol": "YESBANK",
+      "gainPct": 5.58,
+      "caught": false,
+      "caughtBy": {
+        "Weekly": false,
+        "PreMove": false,
+        "Daily": false,
+        "FnoFut": false,
+        "UltraPicks": false,
+        "SmartMoney": false,
+        "PROEdge": false,
+        "OldWeekly": false,
+        "OptionsPro": false
+      },
+      "diagnosis": [
+        "Volume too low: 5d/20d=0.93× (need ≥1.3 for fno-futures pass)"
+      ]
+    },
+    {
       "symbol": "KECL",
       "gainPct": 5.55,
       "caught": false,
@@ -1532,7 +1636,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.74× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.09× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1646,7 +1750,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret5d|=12.7% > 6% threshold"
+        "Pre-breakout filter rejected: prior-day |ret5d|=18.3% > 6% threshold",
+        "Pre-breakout filter rejected: prior-day |ret20d|=31.5% > 25% threshold"
       ]
     },
     {
@@ -1665,7 +1770,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.81× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.89× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1684,7 +1789,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Passed all filters but no engine flagged it — possible conviction floor too high"
+        "Pre-breakout filter rejected: prior-day |ret5d|=9.0% > 6% threshold",
+        "Pre-breakout filter rejected: prior-day |ret20d|=26.2% > 25% threshold"
       ]
     },
     {
@@ -1703,7 +1809,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.41× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.52× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1741,7 +1847,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Volume too low: 5d/20d=0.73× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.84× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1760,8 +1866,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Pre-breakout filter rejected: prior-day |ret20d|=-26.4% > 25% threshold",
-        "Volume too low: 5d/20d=0.63× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.64× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -1781,15 +1886,15 @@
       },
       "diagnosis": [
         "Pre-breakout filter rejected: prior-day |ret5d|=-8.9% > 6% threshold",
-        "Volume too low: 5d/20d=0.76× (need ≥1.3 for fno-futures pass)"
+        "Volume too low: 5d/20d=0.67× (need ≥1.3 for fno-futures pass)"
       ]
     }
   ],
   "diagnoses": {
-    "not_in_universe": 6,
-    "prebreakout_ret5d>6%": 29,
-    "conviction_floor": 40,
-    "prebreakout_ret20d>25%": 6,
-    "vol_too_low": 24
+    "not_in_universe": 5,
+    "prebreakout_ret5d>6%": 41,
+    "prebreakout_ret20d>25%": 12,
+    "conviction_floor": 29,
+    "vol_too_low": 33
   }
 }
