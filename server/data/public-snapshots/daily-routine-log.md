@@ -22133,3 +22133,55 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 17.7s
+
+
+## 2026-12-20T17:27:15.039Z — 22:57 IST
+
+**Book:** WR 49.24% · realised ₹1842329
+**Miss catch-rate:** 0% (0/6)
+**Engine emit:** MASTER 15 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · BSE +9.2%
+  · GRAPHITE +8.3%
+  · NLCINDIA +6.4%
+  · NATCOPHARM +5.6%
+  · TRIVENI +5.4%
+  · RENUKA +5.2%
+
+### Why we missed them (postmortem)
+
+### Patterns detected in the missed movers (for future signal generation)
+
+### Engine health
+  · ⚠STALE trading-journal: age 47.2h, rows 0
+  · ⚠STALE master-setups: age 47.4h, rows 15
+  · ⚠STALE money-printer: age 47.4h, rows 0
+  · ⚠STALE mtf-harmonic: age 47.4h, rows 1
+  · ⚠STALE ichimoku-cloud: age 47.4h, rows 60
+  · ⚠STALE nifty-bias: age 47.4h, rows 0
+  · ⚠STALE harmonic: age 47.4h, rows 76
+  · ⚠STALE elliott-wave: age 47.5h, rows 27
+  · ⚠STALE sector-rotation: age 47.2h, rows 13
+  · ⚠STALE high-quality-setups: age 47.4h, rows 133
+  · ⚠STALE pro-edge: age 47.2h, rows 0
+  · ⚠STALE vp-fib: age 47.4h, rows 245
+  · ✓ miss-analysis: age -0.0h, rows 6
+  · ⚠EMPTY gainer-postmortem: age -0.0h, rows 0
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 3 trades, WR 100%, avgRet +7.34%
+  · CHART-PATTERN: 1 trades, WR 100%, avgRet +10.86%
+  · PRO-EDGE: 1 trades, WR 100%, avgRet +13.74%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/6 caught (0%) · 5.5s
+  ✓ gainer-postmortem: 0/0 would've been caught with tuning · 0.5s
+  ✓ pattern-learner: 0 new fingerprints (store 0) · 0.3s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.2s
+  ✓ daily-core-improvise: 0 tunes applied · WR 49.24% · MASTER 15 · MP 0 · 0.0s
+  ✓ engine-health: 1 fresh · 12 stale · 1 empty · 0 missing · 0.0s
+
+**Total elapsed:** 6.5s
