@@ -1,17 +1,37 @@
 {
-  "generatedAt": "2026-12-22T10:05:49.493Z",
-  "status": "NO_DATA",
-  "note": "NIFTY foresight engine returned null — likely one of: (a) option-chain fetch from NSE returned no expiries (rate-limited or 404), (b) NIFTY daily candles < 60 (Yahoo NIFTY key mismatch or Angel session down). Next tick (~5 min) will retry. See engine logs for the specific line that fired.",
-  "spot": 0,
+  "generatedAt": "2026-12-22T20:00:29.228Z",
+  "status": "OK_FROM_BIAS_COMPOSER",
+  "spot": 25562.55078125,
   "direction": "NEUTRAL",
   "confidence": "LOW",
-  "bullScore": 0,
+  "netScore": 10,
+  "bullScore": 10,
   "bearScore": 0,
-  "netScore": 0,
   "sessionState": "MARKET_CLOSED",
-  "tradePlan": null,
-  "reasoning": {},
-  "smartMoneyLevel": 0,
+  "tradePlan": {
+    "action": "BUY NIFTY 25500 PE",
+    "instrument": "NIFTY 25500 PE",
+    "entry": 142.1,
+    "stopLoss": 99.47,
+    "target1": 198.94,
+    "target2": 255.78,
+    "spotEntry": 25562.55078125,
+    "spotSL": 25818.18,
+    "spotT1": 25306.93,
+    "spotT2": 25051.3,
+    "expectedMoveDays": 5,
+    "reason": "NEUTRAL composite (OI-BUILDUP BULL)"
+  },
+  "reasoning": {
+    "OI-BUILDUP": "BULL · PCR 0.92 · max-pain 25750 (+0.73%) · flows 3↑ 3↓",
+    "LONG-HORIZON": "NEUTRAL · nearest ↑ 26373 (+811) · ↓ 24814 (-749) · 1↑ 4↓ waypoints",
+    "TREND-5D": "NEUTRAL · -1.42%"
+  },
+  "smartMoneyLevel": 25750,
   "smartMoneyDirection": "NEUTRAL",
-  "playbookDetected": []
+  "playbookDetected": [
+    "OI-BUILDUP-BULL"
+  ],
+  "composedFallback": true,
+  "note": "Composed by niftyBiasComposer.ts — foresight engine returned no data (NSE option-chain likely 404 from GH IPs). This synthesis uses OI-buildup + long-horizon + trend so /nifty-outlook renders a live call."
 }
