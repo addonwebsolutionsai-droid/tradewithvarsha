@@ -22565,3 +22565,66 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 3 fresh · 11 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 31.4s
+
+
+## 2026-12-23T08:58:25.459Z — 14:28 IST
+
+**Book:** WR 49.24% · realised ₹1842329
+**Miss catch-rate:** 0% (0/41)
+**Engine emit:** MASTER 15 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SAICAPI +20.0%
+  · SJVN +20.0%
+  · JSWHL +16.8%
+  · TALBROAUTO +15.3%
+  · SCI +12.9%
+  · BOSCHLTD +11.8%
+  · SMT +11.3%
+  · ARIHANTSUP +10.6%
+  · AJAXENGG +10.0%
+  · GRANDOAK +10.0%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 14
+  · rule_fired_but_not_emitted: 4
+  · not_in_universe: 3
+  · extended_freshness_reject: 6
+  · ema_not_stacked: 3
+  · vol_already_elevated: 5
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 20
+  · wyckoff-accumulation: 12
+  · vcp: 4
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 12.8h, rows 0
+  · ✓ master-setups: age 13.0h, rows 15
+  · ⚠EMPTY money-printer: age 13.0h, rows 0
+  · ✓ mtf-harmonic: age 13.0h, rows 2
+  · ✓ ichimoku-cloud: age 13.0h, rows 58
+  · ⚠EMPTY nifty-bias: age 13.0h, rows 0
+  · ✓ harmonic: age 13.0h, rows 81
+  · ✓ elliott-wave: age 13.2h, rows 25
+  · ✓ sector-rotation: age 12.8h, rows 13
+  · ✓ high-quality-setups: age 13.0h, rows 141
+  · ✓ pro-edge: age 12.8h, rows 5
+  · ✓ vp-fib: age 13.0h, rows 222
+  · ✓ miss-analysis: age -0.0h, rows 41
+  · ✓ gainer-postmortem: age -0.0h, rows 39
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 1 trades, WR 100%, avgRet +15.24%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/41 caught (0%) · 8.7s
+  ✓ gainer-postmortem: 4/39 would've been caught with tuning · 0.5s
+  ✓ pattern-learner: 36 new fingerprints (store 36) · 2.5s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.3s
+  ✓ daily-core-improvise: 0 tunes applied · WR 49.24% · MASTER 15 · MP 0 · 0.0s
+  ✓ engine-health: 11 fresh · 0 stale · 3 empty · 0 missing · 0.0s
+
+**Total elapsed:** 12.0s
