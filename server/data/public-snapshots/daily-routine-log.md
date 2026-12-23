@@ -22628,3 +22628,65 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 11 fresh · 0 stale · 3 empty · 0 missing · 0.0s
 
 **Total elapsed:** 12.0s
+
+
+## 2026-12-23T14:11:23.904Z — 19:41 IST
+
+**Book:** WR 50% · realised ₹1846666
+**Miss catch-rate:** 0% (0/69)
+**Engine emit:** MASTER 3 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SAICAPI +20.0%
+  · JBMA +20.0%
+  · TRUALT +20.0%
+  · CLEDUCATE +20.0%
+  · BOSCHLTD +19.5%
+  · ATULAUTO +16.5%
+  · RPEL +15.2%
+  · OLECTRA +14.8%
+  · RIR +14.6%
+  · CGCL +13.4%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 30
+  · vol_already_elevated: 6
+  · rule_fired_but_not_emitted: 4
+  · ema_not_stacked: 6
+  · not_in_universe: 5
+  · extended_freshness_reject: 3
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 46
+  · wyckoff-accumulation: 9
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 4.2h, rows 0
+  · ✓ master-setups: age 4.2h, rows 3
+  · ⚠EMPTY money-printer: age 4.2h, rows 0
+  · ✓ mtf-harmonic: age 18.2h, rows 2
+  · ✓ ichimoku-cloud: age 4.2h, rows 55
+  · ⚠EMPTY nifty-bias: age 4.2h, rows 0
+  · ✓ harmonic: age 18.2h, rows 81
+  · ✓ elliott-wave: age 18.4h, rows 25
+  · ✓ sector-rotation: age 18.0h, rows 13
+  · ✓ high-quality-setups: age 4.2h, rows 136
+  · ⚠EMPTY pro-edge: age 4.2h, rows 0
+  · ✓ vp-fib: age 4.2h, rows 228
+  · ✓ miss-analysis: age -0.0h, rows 69
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 2 trades, WR 100%, avgRet +1.42%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/69 caught (0%) · 11.7s
+  ✓ gainer-postmortem: 4/60 would've been caught with tuning · 0.1s
+  ✓ pattern-learner: 63 new fingerprints (store 63) · 4.2s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.1s
+  ✓ daily-core-improvise: 0 tunes applied · WR 50% · MASTER 3 · MP 0 · 0.0s
+  ✓ engine-health: 10 fresh · 0 stale · 4 empty · 0 missing · 0.0s
+
+**Total elapsed:** 16.2s
