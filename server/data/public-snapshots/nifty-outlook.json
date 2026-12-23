@@ -1,37 +1,35 @@
 {
-  "generatedAt": "2026-12-23T10:00:16.572Z",
+  "generatedAt": "2026-12-23T19:36:14.469Z",
   "status": "OK_FROM_BIAS_COMPOSER",
-  "spot": 25459.95,
+  "spot": 25562.55078125,
   "direction": "NEUTRAL",
   "confidence": "LOW",
-  "netScore": -10,
+  "netScore": 0,
   "bullScore": 0,
-  "bearScore": 10,
+  "bearScore": 0,
   "sessionState": "MARKET_CLOSED",
   "tradePlan": {
-    "action": "BUY NIFTY 25400 PE",
-    "instrument": "NIFTY 25400 PE",
-    "entry": 172.95,
-    "stopLoss": 121.06,
-    "target1": 242.13,
-    "target2": 311.31,
-    "spotEntry": 25459.95,
-    "spotSL": 25714.55,
-    "spotT1": 25205.35,
-    "spotT2": 24950.75,
+    "action": "BUY NIFTY 25500 PE",
+    "instrument": "NIFTY 25500 PE",
+    "entry": 158.2,
+    "stopLoss": 110.74,
+    "target1": 221.48,
+    "target2": 284.76,
+    "spotEntry": 25562.55078125,
+    "spotSL": 25818.18,
+    "spotT1": 25306.93,
+    "spotT2": 25051.3,
     "expectedMoveDays": 5,
-    "reason": "NEUTRAL composite (TREND-5D BEAR)"
+    "reason": "NEUTRAL composite ()"
   },
   "reasoning": {
-    "OI-BUILDUP": "NEUTRAL · PCR 0.78 · max-pain 25500 (+0.16%) · flows 3↑ 3↓",
-    "LONG-HORIZON": "NEUTRAL · nearest ↑ 26373 (+913) · ↓ 24937 (-523) · 1↑ 4↓ waypoints",
-    "TREND-5D": "BEAR · -1.70%"
+    "OI-BUILDUP": "NEUTRAL · PCR 0.84 · max-pain 25500 (-0.24%) · flows 3↑ 3↓",
+    "LONG-HORIZON": "NEUTRAL · nearest ↑ 26373 (+811) · ↓ 24999 (-563) · 1↑ 4↓ waypoints",
+    "TREND-5D": "NEUTRAL · -1.42%"
   },
   "smartMoneyLevel": 25500,
   "smartMoneyDirection": "NEUTRAL",
-  "playbookDetected": [
-    "TREND-5D-BEAR"
-  ],
+  "playbookDetected": [],
   "composedFallback": true,
   "note": "Composed by niftyBiasComposer.ts — foresight engine returned no data (NSE option-chain likely 404 from GH IPs). This synthesis uses OI-buildup + long-horizon + trend so /nifty-outlook renders a live call."
 }
