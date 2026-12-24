@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-23T19:36:14.469Z",
-  "spot": 25562.55078125,
-  "direction": "NEUTRAL",
+  "generatedAt": "2026-12-24T09:53:05.878Z",
+  "spot": 25272.849609375,
+  "direction": "BEARISH",
   "confidence": "LOW",
-  "netScore": 0,
-  "bullScore": 0,
-  "bearScore": 0,
+  "netScore": -15,
+  "bullScore": 10,
+  "bearScore": 25,
   "sources": [
     {
       "name": "OI-BUILDUP",
-      "vote": "NEUTRAL",
-      "weight": 25,
-      "detail": "PCR 0.84 · max-pain 25500 (-0.24%) · flows 3↑ 3↓"
+      "vote": "BULL",
+      "weight": 10,
+      "detail": "PCR 0.83 · max-pain 25500 (+0.90%) · flows 3↑ 3↓"
     },
     {
       "name": "LONG-HORIZON",
-      "vote": "NEUTRAL",
+      "vote": "BEAR",
       "weight": 15,
-      "detail": "nearest ↑ 26373 (+811) · ↓ 24999 (-563) · 1↑ 4↓ waypoints"
+      "detail": "nearest ↑ 26373 (+1100) · ↓ 24774 (-499) · 1↑ 4↓ waypoints"
     },
     {
       "name": "TREND-5D",
-      "vote": "NEUTRAL",
-      "weight": 0,
-      "detail": "-1.42%"
+      "vote": "BEAR",
+      "weight": 10,
+      "detail": "-1.51%"
     }
   ],
   "tradePlan": {
-    "action": "BUY NIFTY 25500 PE",
-    "instrument": "NIFTY 25500 PE",
-    "entry": 158.2,
-    "stopLoss": 110.74,
-    "target1": 221.48,
-    "target2": 284.76,
-    "spotEntry": 25562.55078125,
-    "spotSL": 25818.18,
-    "spotT1": 25306.93,
-    "spotT2": 25051.3,
+    "action": "BUY NIFTY 25200 PE",
+    "instrument": "NIFTY 25200 PE",
+    "entry": 146.8,
+    "stopLoss": 102.76,
+    "target1": 205.52,
+    "target2": 264.24,
+    "spotEntry": 25272.849609375,
+    "spotSL": 25525.58,
+    "spotT1": 25020.12,
+    "spotT2": 24767.39,
     "expectedMoveDays": 5,
-    "reason": "NEUTRAL composite ()"
+    "reason": "BEARISH composite (OI-BUILDUP BULL · LONG-HORIZON BEAR · TREND-5D BEAR)"
   },
-  "humanExplain": "NIFTY BIAS: NEUTRAL · LOW confidence · net +0\nSpot: ₹25562.55   Bull score: 0   Bear score: 0\n\nSource votes:\n  ⚪ OI-BUILDUP (+25) — PCR 0.84 · max-pain 25500 (-0.24%) · flows 3↑ 3↓\n  ⚪ LONG-HORIZON (+15) — nearest ↑ 26373 (+811) · ↓ 24999 (-563) · 1↑ 4↓ waypoints\n  ⚪ TREND-5D (+0) — -1.42%\n\nTrade: BUY NIFTY 25500 PE @ ₹158.2\nSL ₹110.74 · T1 ₹221.48 · T2 ₹284.76\nSpot band: entry ₹25562.55078125 · T1 ₹25306.93 · T2 ₹25051.3 · SL ₹25818.18"
+  "humanExplain": "NIFTY BIAS: BEARISH · LOW confidence · net -15\nSpot: ₹25272.85   Bull score: 10   Bear score: 25\n\nSource votes:\n  🟢 OI-BUILDUP (+10) — PCR 0.83 · max-pain 25500 (+0.90%) · flows 3↑ 3↓\n  🔴 LONG-HORIZON (+15) — nearest ↑ 26373 (+1100) · ↓ 24774 (-499) · 1↑ 4↓ waypoints\n  🔴 TREND-5D (+10) — -1.51%\n\nTrade: BUY NIFTY 25200 PE @ ₹146.8\nSL ₹102.76 · T1 ₹205.52 · T2 ₹264.24\nSpot band: entry ₹25272.849609375 · T1 ₹25020.12 · T2 ₹24767.39 · SL ₹25525.58"
 }
