@@ -22753,3 +22753,65 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 10 fresh · 0 stale · 4 empty · 0 missing · 0.0s
 
 **Total elapsed:** 25.8s
+
+
+## 2026-12-24T09:09:03.711Z — 14:39 IST
+
+**Book:** WR 50% · realised ₹1846666
+**Miss catch-rate:** 0% (0/72)
+**Engine emit:** MASTER 2 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SAICAPI +20.0%
+  · JBMA +20.0%
+  · TRUALT +20.0%
+  · CLEDUCATE +20.0%
+  · ATULAUTO +16.5%
+  · RPEL +15.2%
+  · OLECTRA +14.8%
+  · RIR +14.6%
+  · CGCL +13.4%
+  · INDBANK +11.6%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 31
+  · vol_already_elevated: 7
+  · rule_fired_but_not_emitted: 4
+  · ema_not_stacked: 6
+  · not_in_universe: 5
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 46
+  · wyckoff-accumulation: 8
+  · vcp: 1
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 13.4h, rows 0
+  · ✓ master-setups: age 13.5h, rows 2
+  · ⚠EMPTY money-printer: age 13.5h, rows 0
+  · ✓ mtf-harmonic: age 13.5h, rows 1
+  · ✓ ichimoku-cloud: age 13.5h, rows 60
+  · ⚠EMPTY nifty-bias: age 13.5h, rows 0
+  · ✓ harmonic: age 13.6h, rows 70
+  · ✓ elliott-wave: age 13.7h, rows 18
+  · ✓ sector-rotation: age 13.4h, rows 13
+  · ✓ high-quality-setups: age 13.6h, rows 138
+  · ✓ pro-edge: age 13.4h, rows 2
+  · ✓ vp-fib: age 13.6h, rows 239
+  · ✓ miss-analysis: age -0.0h, rows 72
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 2 trades, WR 100%, avgRet +1.42%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/72 caught (0%) · 9.3s
+  ✓ gainer-postmortem: 4/60 would've been caught with tuning · 0.1s
+  ✓ pattern-learner: 63 new fingerprints (store 63) · 4.7s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.2s
+  ✓ daily-core-improvise: 0 tunes applied · WR 50% · MASTER 2 · MP 0 · 0.0s
+  ✓ engine-health: 11 fresh · 0 stale · 3 empty · 0 missing · 0.0s
+
+**Total elapsed:** 14.3s
