@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:20:59.703Z",
+  "generatedAt": "2026-12-26T08:54:54.187Z",
   "totalGainers": 60,
   "caughtCount": 1,
   "wouldHaveCaughtCount": 4,
@@ -12,8 +12,8 @@
     "not_coil_pattern": 24,
     "not_in_universe": 7,
     "rule_fired_but_not_emitted": 4,
-    "vol_already_elevated": 17,
-    "ema_not_stacked": 6,
+    "vol_already_elevated": 18,
+    "ema_not_stacked": 5,
     "extended_freshness_reject": 1
   },
   "rows": [
@@ -567,12 +567,12 @@
       "sources": [
         "nse-bhavcopy"
       ],
-      "caughtTodayByOurTabs": true,
+      "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
       "patternDetected": "unknown",
       "preMoveFeatures": null,
-      "missReason": "— (caught)",
-      "recommendation": "No action needed"
+      "missReason": "Volume was already elevated (1.84× 20d) before the move — fails our dry-up filter",
+      "recommendation": "Loosen dry-up filter from <1.0 to <1.3, or add vol-surge path alongside dry-up path"
     },
     {
       "symbol": "MANAKCOAT",
@@ -684,12 +684,12 @@
       "sources": [
         "nse-bhavcopy"
       ],
-      "caughtTodayByOurTabs": false,
+      "caughtTodayByOurTabs": true,
       "wouldHaveFiredDaysAgo": null,
       "patternDetected": "vcp",
       "preMoveFeatures": null,
-      "missReason": "EMA stack not bullish (9 < 21 or below 50) — moved despite weak trend structure",
-      "recommendation": "Add news/insider scanner OR loosen EMA stack requirement for small caps"
+      "missReason": "— (caught)",
+      "recommendation": "No action needed"
     },
     {
       "symbol": "AEROFLEX",
