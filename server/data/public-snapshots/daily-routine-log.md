@@ -23193,3 +23193,66 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 6 fresh · 0 stale · 8 empty · 0 missing · 0.0s
 
 **Total elapsed:** 32.0s
+
+
+## 2026-12-26T13:35:41.691Z — 19:05 IST
+
+**Book:** WR 49.26% · realised ₹1852509
+**Miss catch-rate:** 0% (0/65)
+**Engine emit:** MASTER 15 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SUPREME +20.0%
+  · APPLCONTNR +18.9%
+  · CARLINDIA +18.5%
+  · TRUALT +15.0%
+  · JUBLINGREA +14.9%
+  · PRISMOYO +14.3%
+  · BAJAJST +12.8%
+  · INDOCO +12.7%
+  · KANORICHEM +11.9%
+  · REGAAL +11.6%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 24
+  · not_in_universe: 8
+  · rule_fired_but_not_emitted: 4
+  · vol_already_elevated: 18
+  · ema_not_stacked: 4
+  · extended_freshness_reject: 1
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 38
+  · wyckoff-accumulation: 13
+  · vcp: 1
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 18.2h, rows 0
+  · ✓ master-setups: age 18.2h, rows 15
+  · ⚠EMPTY money-printer: age 18.2h, rows 0
+  · ⚠EMPTY mtf-harmonic: age 18.2h, rows 0
+  · ✓ ichimoku-cloud: age 18.3h, rows 65
+  · ⚠EMPTY nifty-bias: age 18.2h, rows 0
+  · ⚠EMPTY harmonic: age 18.3h, rows 0
+  · ⚠EMPTY elliott-wave: age 18.4h, rows 0
+  · ✓ sector-rotation: age 18.2h, rows 13
+  · ✓ high-quality-setups: age 18.3h, rows 83
+  · ⚠EMPTY pro-edge: age 18.2h, rows 0
+  · ⚠EMPTY vp-fib: age 18.3h, rows 0
+  · ✓ miss-analysis: age -0.0h, rows 65
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 4 trades, WR 50%, avgRet -0.63%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/65 caught (0%) · 7.8s
+  ✓ gainer-postmortem: 4/60 would've been caught with tuning · 0.3s
+  ✓ pattern-learner: 57 new fingerprints (store 57) · 4.3s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.2s
+  ✓ daily-core-improvise: 0 tunes applied · WR 49.26% · MASTER 15 · MP 0 · 0.0s
+  ✓ engine-health: 6 fresh · 0 stale · 8 empty · 0 missing · 0.0s
+
+**Total elapsed:** 12.7s
