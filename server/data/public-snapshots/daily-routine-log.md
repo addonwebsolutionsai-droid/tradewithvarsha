@@ -23382,3 +23382,66 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 21.2s
+
+
+## 2026-12-27T13:48:23.290Z — 19:18 IST
+
+**Book:** WR 49.26% · realised ₹1852509
+**Miss catch-rate:** 0% (0/65)
+**Engine emit:** MASTER 15 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SUPREME +20.0%
+  · APPLCONTNR +18.9%
+  · CARLINDIA +18.5%
+  · TRUALT +15.0%
+  · JUBLINGREA +14.9%
+  · PRISMOYO +14.3%
+  · BAJAJST +12.8%
+  · INDOCO +12.7%
+  · KANORICHEM +11.9%
+  · REGAAL +11.6%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 24
+  · not_in_universe: 8
+  · rule_fired_but_not_emitted: 4
+  · vol_already_elevated: 18
+  · ema_not_stacked: 4
+  · extended_freshness_reject: 1
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 38
+  · wyckoff-accumulation: 13
+  · vcp: 1
+
+### Engine health
+  · ⚠STALE trading-journal: age 42.4h, rows 0
+  · ⚠STALE master-setups: age 42.5h, rows 15
+  · ⚠STALE money-printer: age 42.5h, rows 0
+  · ⚠STALE mtf-harmonic: age 42.5h, rows 0
+  · ⚠STALE ichimoku-cloud: age 42.5h, rows 65
+  · ⚠STALE nifty-bias: age 42.5h, rows 0
+  · ⚠STALE harmonic: age 42.5h, rows 0
+  · ⚠STALE elliott-wave: age 42.6h, rows 0
+  · ⚠STALE sector-rotation: age 42.5h, rows 13
+  · ⚠STALE high-quality-setups: age 42.5h, rows 83
+  · ⚠STALE pro-edge: age 42.4h, rows 0
+  · ⚠STALE vp-fib: age 42.5h, rows 0
+  · ✓ miss-analysis: age -0.0h, rows 65
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 4 trades, WR 50%, avgRet -0.63%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/65 caught (0%) · 8.0s
+  ✓ gainer-postmortem: 4/60 would've been caught with tuning · 0.1s
+  ✓ pattern-learner: 57 new fingerprints (store 57) · 4.1s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.2s
+  ✓ daily-core-improvise: 0 tunes applied · WR 49.26% · MASTER 15 · MP 0 · 0.0s
+  ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
+
+**Total elapsed:** 12.4s
