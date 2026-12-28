@@ -23508,3 +23508,66 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 2 fresh · 12 stale · 0 empty · 0 missing · 0.0s
 
 **Total elapsed:** 19.1s
+
+
+## 2026-12-28T10:07:54.411Z — 15:37 IST
+
+**Book:** WR 49.26% · realised ₹1852509
+**Miss catch-rate:** 0% (0/66)
+**Engine emit:** MASTER 2 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SUPREME +20.0%
+  · APPLCONTNR +18.9%
+  · CARLINDIA +18.5%
+  · TRUALT +15.0%
+  · JUBLINGREA +14.9%
+  · PRISMOYO +14.3%
+  · BAJAJST +12.8%
+  · INDOCO +12.7%
+  · KANORICHEM +11.9%
+  · REGAAL +11.6%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 27
+  · not_in_universe: 8
+  · vol_already_elevated: 16
+  · extended_freshness_reject: 1
+  · ema_not_stacked: 3
+  · rule_fired_but_not_emitted: 3
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 37
+  · wyckoff-accumulation: 13
+  · vcp: 2
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 15.3h, rows 0
+  · ✓ master-setups: age 15.3h, rows 2
+  · ⚠EMPTY money-printer: age 15.4h, rows 0
+  · ✓ mtf-harmonic: age 15.4h, rows 1
+  · ✓ ichimoku-cloud: age 15.4h, rows 19
+  · ⚠EMPTY nifty-bias: age 15.4h, rows 0
+  · ✓ harmonic: age 15.4h, rows 70
+  · ✓ elliott-wave: age 15.5h, rows 17
+  · ✓ sector-rotation: age 15.3h, rows 13
+  · ✓ high-quality-setups: age 15.4h, rows 97
+  · ⚠EMPTY pro-edge: age 15.3h, rows 0
+  · ✓ vp-fib: age 15.4h, rows 220
+  · ✓ miss-analysis: age -0.0h, rows 66
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 4 trades, WR 50%, avgRet -0.63%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/66 caught (0%) · 12.9s
+  ✓ gainer-postmortem: 3/60 would've been caught with tuning · 0.5s
+  ✓ pattern-learner: 57 new fingerprints (store 57) · 4.2s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.3s
+  ✓ daily-core-improvise: 0 tunes applied · WR 49.26% · MASTER 2 · MP 0 · 0.0s
+  ✓ engine-health: 10 fresh · 0 stale · 4 empty · 0 missing · 0.0s
+
+**Total elapsed:** 17.9s
