@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:16:45.491Z",
+  "generatedAt": "2026-12-29T20:57:29.727Z",
   "totalGainers": 44,
   "caughtCount": 0,
   "missedCount": 44,
@@ -387,7 +387,7 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Insufficient candle history (likely not in scanner universe)"
+        "Passed all filters but no engine flagged it — possible conviction floor too high"
       ]
     },
     {
@@ -521,7 +521,8 @@
         "OptionsPro": false
       },
       "diagnosis": [
-        "Insufficient candle history (likely not in scanner universe)"
+        "Pre-breakout filter rejected: prior-day |ret5d|=-9.0% > 6% threshold",
+        "Volume too low: 5d/20d=0.87× (need ≥1.3 for fno-futures pass)"
       ]
     },
     {
@@ -853,10 +854,10 @@
     }
   ],
   "diagnoses": {
-    "prebreakout_ret5d>6%": 15,
-    "not_in_universe": 3,
-    "vol_too_low": 24,
-    "conviction_floor": 9,
+    "prebreakout_ret5d>6%": 16,
+    "not_in_universe": 1,
+    "vol_too_low": 25,
+    "conviction_floor": 10,
     "prebreakout_ret20d>25%": 3
   }
 }

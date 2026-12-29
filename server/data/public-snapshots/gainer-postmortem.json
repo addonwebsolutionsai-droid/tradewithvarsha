@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-29T20:16:58.305Z",
+  "generatedAt": "2026-12-29T20:57:29.727Z",
   "totalGainers": 41,
   "caughtCount": 0,
   "wouldHaveCaughtCount": 4,
   "patternBreakdown": {
-    "unknown": 25,
+    "unknown": 27,
     "vcp": 3,
     "wyckoff-accumulation": 10
   },
   "topMissReasons": {
-    "not_coil_pattern": 17,
-    "not_in_universe": 3,
+    "not_coil_pattern": 18,
+    "not_in_universe": 1,
     "scanner_gap": 2,
     "rule_fired_but_not_emitted": 4,
     "ema_not_stacked": 12,
     "vol_already_elevated": 2,
-    "extended_freshness_reject": 1
+    "extended_freshness_reject": 2
   },
   "rows": [
     {
@@ -268,10 +268,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "no-data",
+      "patternDetected": "unknown",
       "preMoveFeatures": null,
-      "missReason": "Not in scanner universe (no candle history available)",
-      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
+      "missReason": "Stock was already extended (5d -6.59%, 20d -7.04%) — hit our freshness reject",
+      "recommendation": "For wave-2 continuation candidates, extend wave2 scanner to micro/small caps"
     },
     {
       "symbol": "SEDEMAC",
@@ -359,10 +359,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "no-data",
+      "patternDetected": "unknown",
       "preMoveFeatures": null,
-      "missReason": "Not in scanner universe (no candle history available)",
-      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
+      "missReason": "Too wide a range (BB-w 26.26%) — not a coil setup. Pattern was momentum-driven, not pre-breakout.",
+      "recommendation": "Add momentum-style scanner: ret5d > 10% + vol > 2× + RSI > 60 firing"
     },
     {
       "symbol": "FRACTAL",
