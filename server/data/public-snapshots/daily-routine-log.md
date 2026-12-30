@@ -24010,3 +24010,65 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 10 fresh · 0 stale · 4 empty · 0 missing · 0.0s
 
 **Total elapsed:** 13.1s
+
+
+## 2026-12-30T19:48:57.117Z — 01:18 IST
+
+**Book:** WR 49.28% · realised ₹1843955
+**Miss catch-rate:** 0% (0/25)
+**Engine emit:** MASTER 15 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SHEMAROO +20.0%
+  · HBSL +20.0%
+  · UJINPHARMA +19.3%
+  · MASKINVEST +16.7%
+  · NDLVENTURE +13.5%
+  · MPIMANIPAL +10.5%
+  · RBZJEWEL +10.1%
+  · ANMOL +9.9%
+  · AXISCADES +9.4%
+  · TIERAMET +8.2%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 10
+  · not_in_universe: 2
+  · ema_not_stacked: 8
+  · rule_fired_but_not_emitted: 1
+  · extended_freshness_reject: 1
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 13
+  · vcp: 1
+  · wyckoff-accumulation: 7
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 22.8h, rows 0
+  · ✓ master-setups: age 23.0h, rows 15
+  · ⚠EMPTY money-printer: age 23.0h, rows 0
+  · ✓ mtf-harmonic: age 23.0h, rows 1
+  · ✓ ichimoku-cloud: age 23.0h, rows 58
+  · ⚠EMPTY nifty-bias: age 23.0h, rows 0
+  · ✓ harmonic: age 23.1h, rows 85
+  · ✓ elliott-wave: age 23.2h, rows 11
+  · ✓ sector-rotation: age 22.9h, rows 13
+  · ✓ high-quality-setups: age 23.0h, rows 88
+  · ⚠EMPTY pro-edge: age 9.2h, rows 0
+  · ✓ vp-fib: age 23.0h, rows 217
+  · ✓ miss-analysis: age -0.0h, rows 25
+  · ✓ gainer-postmortem: age -0.0h, rows 23
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 4 trades, WR 25%, avgRet -2.35%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/25 caught (0%) · 9.7s
+  ✓ gainer-postmortem: 1/23 would've been caught with tuning · 0.1s
+  ✓ pattern-learner: 21 new fingerprints (store 21) · 2.0s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.3s
+  ✓ daily-core-improvise: 0 tunes applied · WR 49.28% · MASTER 15 · MP 0 · 0.1s
+  ✓ engine-health: 10 fresh · 0 stale · 4 empty · 0 missing · 0.0s
+
+**Total elapsed:** 12.3s
