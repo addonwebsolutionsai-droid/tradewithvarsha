@@ -24072,3 +24072,66 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 10 fresh · 0 stale · 4 empty · 0 missing · 0.0s
 
 **Total elapsed:** 12.3s
+
+
+## 2026-12-31T09:43:27.842Z — 15:13 IST
+
+**Book:** WR 49.28% · realised ₹1843955
+**Miss catch-rate:** 0% (0/33)
+**Engine emit:** MASTER 15 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · SHEMAROO +20.0%
+  · HBSL +20.0%
+  · UJINPHARMA +19.3%
+  · MASKINVEST +16.7%
+  · NDLVENTURE +13.5%
+  · MPIMANIPAL +10.5%
+  · RBZJEWEL +10.1%
+  · ANMOL +9.9%
+  · AXISCADES +9.4%
+  · RATNAMANI +8.9%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 8
+  · not_in_universe: 2
+  · vol_already_elevated: 8
+  · rule_fired_but_not_emitted: 1
+  · extended_freshness_reject: 1
+  · ema_not_stacked: 2
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 13
+  · wyckoff-accumulation: 6
+  · vcp: 2
+
+### Engine health
+  · ⚠STALE trading-journal: age 36.8h, rows 0
+  · ⚠STALE master-setups: age 36.9h, rows 15
+  · ⚠STALE money-printer: age 36.9h, rows 0
+  · ⚠STALE mtf-harmonic: age 36.9h, rows 1
+  · ⚠STALE ichimoku-cloud: age 36.9h, rows 58
+  · ⚠STALE nifty-bias: age 36.9h, rows 0
+  · ⚠STALE harmonic: age 37.0h, rows 85
+  · ⚠STALE elliott-wave: age 37.1h, rows 11
+  · ⚠STALE sector-rotation: age 36.8h, rows 13
+  · ⚠STALE high-quality-setups: age 36.9h, rows 88
+  · ⚠EMPTY pro-edge: age 23.1h, rows 0
+  · ⚠STALE vp-fib: age 36.9h, rows 217
+  · ✓ miss-analysis: age -0.0h, rows 33
+  · ✓ gainer-postmortem: age -0.0h, rows 23
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 4 trades, WR 25%, avgRet -2.35%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/33 caught (0%) · 10.0s
+  ✓ gainer-postmortem: 1/23 would've been caught with tuning · 0.3s
+  ✓ pattern-learner: 21 new fingerprints (store 21) · 2.0s
+  ✓ self-improve: 14 strategy overrides · +0 new adjustments · 0.2s
+  ✓ daily-core-improvise: 0 tunes applied · WR 49.28% · MASTER 15 · MP 0 · 0.0s
+  ✓ engine-health: 2 fresh · 11 stale · 1 empty · 0 missing · 0.0s
+
+**Total elapsed:** 12.5s
