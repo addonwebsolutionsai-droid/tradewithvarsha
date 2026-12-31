@@ -1,17 +1,37 @@
 {
-  "generatedAt": "2026-12-31T09:43:40.324Z",
+  "generatedAt": "2026-12-31T14:48:34.645Z",
   "windowDays": 7,
-  "bookWinRate": 49.28,
-  "bookRealisedPnl": 1843955.26,
+  "bookWinRate": 47.89,
+  "bookRealisedPnl": 1832980.8,
   "perSourceStats": [
     {
       "source": "WEEKLY-PICK",
-      "trades": 4,
+      "trades": 3,
       "wins": 1,
-      "losses": 3,
-      "winRatePct": 25,
-      "avgReturnPct": -2.35,
-      "worstSymbol": "LICNMID100",
+      "losses": 2,
+      "winRatePct": 33.3,
+      "avgReturnPct": -2.96,
+      "worstSymbol": "J&KBANK",
+      "repeatedLosses": 1
+    },
+    {
+      "source": "CHART-PATTERN",
+      "trades": 2,
+      "wins": 0,
+      "losses": 2,
+      "winRatePct": 0,
+      "avgReturnPct": -3.73,
+      "worstSymbol": "SANOFI",
+      "repeatedLosses": 1
+    },
+    {
+      "source": "ICHIMOKU",
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "winRatePct": 0,
+      "avgReturnPct": -2.22,
+      "worstSymbol": "BANKNIFTY",
       "repeatedLosses": 1
     }
   ],
@@ -23,9 +43,27 @@
       "type": "INFO",
       "target": "WEEKLY-PICK",
       "metric": "sample-size",
-      "from": 4,
+      "from": 3,
       "to": 5,
-      "reason": "WEEKLY-PICK: only 4 closed trades — need ≥ 5 for gate tuning",
+      "reason": "WEEKLY-PICK: only 3 closed trades — need ≥ 5 for gate tuning",
+      "applied": false
+    },
+    {
+      "type": "INFO",
+      "target": "CHART-PATTERN",
+      "metric": "sample-size",
+      "from": 2,
+      "to": 5,
+      "reason": "CHART-PATTERN: only 2 closed trades — need ≥ 5 for gate tuning",
+      "applied": false
+    },
+    {
+      "type": "INFO",
+      "target": "ICHIMOKU",
+      "metric": "sample-size",
+      "from": 1,
+      "to": 5,
+      "reason": "ICHIMOKU: only 1 closed trades — need ≥ 5 for gate tuning",
       "applied": false
     },
     {
@@ -33,8 +71,8 @@
       "target": "MASTER",
       "metric": "pillar-kill",
       "from": "pillar-1-multi-source (1 sources within 0.0d, bestScore 60)",
-      "to": "33%",
-      "reason": "pillar-1-multi-source (1 sources within 0.0d, bestScore 60) killed 174 candidates (33% of filtered)",
+      "to": "34%",
+      "reason": "pillar-1-multi-source (1 sources within 0.0d, bestScore 60) killed 202 candidates (34% of filtered)",
       "applied": false
     },
     {
@@ -42,8 +80,8 @@
       "target": "MASTER",
       "metric": "pillar-kill",
       "from": "pillar-1-multi-source (1 sources within 0.0d, bestScore 55)",
-      "to": "14%",
-      "reason": "pillar-1-multi-source (1 sources within 0.0d, bestScore 55) killed 73 candidates (14% of filtered)",
+      "to": "12%",
+      "reason": "pillar-1-multi-source (1 sources within 0.0d, bestScore 55) killed 74 candidates (12% of filtered)",
       "applied": false
     },
     {
@@ -51,10 +89,10 @@
       "target": "MASTER",
       "metric": "pillar-kill",
       "from": "pillar-1-multi-source (1 sources within 0.0d, bestScore 53)",
-      "to": "6%",
-      "reason": "pillar-1-multi-source (1 sources within 0.0d, bestScore 53) killed 34 candidates (6% of filtered)",
+      "to": "5%",
+      "reason": "pillar-1-multi-source (1 sources within 0.0d, bestScore 53) killed 30 candidates (5% of filtered)",
       "applied": false
     }
   ],
-  "humanExplain": "Daily improvisation · 2026-12-31\nBook WR 49.28% · realised ₹1843955 · book ₹2835863\nMiss catch-rate 0% · MASTER 15 · Money-Printer 0\n\nPer-source stats (7d window):\n  WEEKLY-PICK          · trades   4 · WR  25% · avgRet -2.35%\n\nImprovements applied: 0 · flagged for review: 4"
+  "humanExplain": "Daily improvisation · 2026-12-31\nBook WR 47.89% · realised ₹1832981 · book ₹-596991682\nMiss catch-rate 0% · MASTER 15 · Money-Printer 0\n\nPer-source stats (7d window):\n  WEEKLY-PICK          · trades   3 · WR  33% · avgRet -2.96%\n  CHART-PATTERN        · trades   2 · WR   0% · avgRet -3.73%\n  ICHIMOKU             · trades   1 · WR   0% · avgRet -2.22%\n\nImprovements applied: 0 · flagged for review: 6"
 }
