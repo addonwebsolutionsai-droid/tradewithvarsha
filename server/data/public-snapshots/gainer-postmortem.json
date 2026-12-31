@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T20:03:29.400Z",
+  "generatedAt": "2026-12-31T20:38:50.694Z",
   "totalGainers": 60,
-  "caughtCount": 1,
+  "caughtCount": 0,
   "wouldHaveCaughtCount": 2,
   "patternBreakdown": {
-    "unknown": 45,
+    "unknown": 47,
     "vcp": 1,
-    "wyckoff-accumulation": 8
+    "wyckoff-accumulation": 9
   },
   "topMissReasons": {
-    "not_coil_pattern": 41,
-    "ema_not_stacked": 5,
-    "not_in_universe": 6,
+    "not_coil_pattern": 43,
+    "ema_not_stacked": 6,
     "rule_fired_but_not_emitted": 2,
+    "not_in_universe": 3,
     "vol_already_elevated": 2,
-    "extended_freshness_reject": 3
+    "extended_freshness_reject": 4
   },
   "rows": [
     {
@@ -181,10 +181,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "no-data",
+      "patternDetected": "unknown",
       "preMoveFeatures": null,
-      "missReason": "Not in scanner universe (no candle history available)",
-      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
+      "missReason": "Too wide a range (BB-w 27.11%) — not a coil setup. Pattern was momentum-driven, not pre-breakout.",
+      "recommendation": "Add momentum-style scanner: ret5d > 10% + vol > 2× + RSI > 60 firing"
     },
     {
       "symbol": "UNITEDPOLY",
@@ -405,10 +405,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "no-data",
+      "patternDetected": "unknown",
       "preMoveFeatures": null,
-      "missReason": "Not in scanner universe (no candle history available)",
-      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
+      "missReason": "Too wide a range (BB-w 20.43%) — not a coil setup. Pattern was momentum-driven, not pre-breakout.",
+      "recommendation": "Add momentum-style scanner: ret5d > 10% + vol > 2× + RSI > 60 firing"
     },
     {
       "symbol": "OSWALAGRO",
@@ -520,12 +520,12 @@
       "sources": [
         "nse-bhavcopy"
       ],
-      "caughtTodayByOurTabs": true,
+      "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
       "patternDetected": "wyckoff-accumulation",
       "preMoveFeatures": null,
-      "missReason": "— (caught)",
-      "recommendation": "No action needed"
+      "missReason": "Stock was already extended (5d -7.04%, 20d -10.94%) — hit our freshness reject",
+      "recommendation": "For wave-2 continuation candidates, extend wave2 scanner to micro/small caps"
     },
     {
       "symbol": "SALSTEEL",
@@ -613,10 +613,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "no-data",
+      "patternDetected": "wyckoff-accumulation",
       "preMoveFeatures": null,
-      "missReason": "Not in scanner universe (no candle history available)",
-      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
+      "missReason": "EMA stack not bullish (9 < 21 or below 50) — moved despite weak trend structure",
+      "recommendation": "Add news/insider scanner OR loosen EMA stack requirement for small caps"
     },
     {
       "symbol": "BIGBLOC",
