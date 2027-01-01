@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2027-01-01T20:14:45.430Z",
+  "generatedAt": "2027-01-01T20:51:29.985Z",
   "totalGainers": 60,
-  "caughtCount": 0,
+  "caughtCount": 1,
   "wouldHaveCaughtCount": 3,
   "patternBreakdown": {
-    "unknown": 39,
+    "unknown": 40,
     "wyckoff-accumulation": 16,
     "vcp": 3
   },
   "topMissReasons": {
     "not_coil_pattern": 38,
     "vol_already_elevated": 2,
-    "not_in_universe": 2,
+    "not_in_universe": 1,
     "ema_not_stacked": 13,
     "extended_freshness_reject": 1,
     "rule_fired_but_not_emitted": 3,
@@ -195,10 +195,10 @@
       ],
       "caughtTodayByOurTabs": false,
       "wouldHaveFiredDaysAgo": null,
-      "patternDetected": "no-data",
+      "patternDetected": "unknown",
       "preMoveFeatures": null,
-      "missReason": "Not in scanner universe (no candle history available)",
-      "recommendation": "Add to MARKET_ALL scan list; verify Angel ScripMaster has token"
+      "missReason": "Too wide a range (BB-w 24.16%) — not a coil setup. Pattern was momentum-driven, not pre-breakout.",
+      "recommendation": "Add momentum-style scanner: ret5d > 10% + vol > 2× + RSI > 60 firing"
     },
     {
       "symbol": "ASIANENE",
@@ -586,12 +586,12 @@
       "sources": [
         "nse-bhavcopy"
       ],
-      "caughtTodayByOurTabs": false,
+      "caughtTodayByOurTabs": true,
       "wouldHaveFiredDaysAgo": null,
       "patternDetected": "unknown",
       "preMoveFeatures": null,
-      "missReason": "Too wide a range (BB-w 24.88%) — not a coil setup. Pattern was momentum-driven, not pre-breakout.",
-      "recommendation": "Add momentum-style scanner: ret5d > 10% + vol > 2× + RSI > 60 firing"
+      "missReason": "— (caught)",
+      "recommendation": "No action needed"
     },
     {
       "symbol": "SYNCOMF",
