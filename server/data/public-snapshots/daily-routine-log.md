@@ -24394,3 +24394,68 @@ Schedule: 08:00 / 12:00 / 18:00 IST.
   ✓ engine-health: 11 fresh · 0 stale · 3 empty · 0 missing · 0.0s
 
 **Total elapsed:** 23.7s
+
+
+## 2027-01-01T20:14:34.963Z — 01:44 IST
+
+**Book:** WR 48.25% · realised ₹1852000
+**Miss catch-rate:** 0% (0/119)
+**Engine emit:** MASTER 15 · Money-Printer 0
+
+### Top misses today (10-20% movers we didn't catch)
+  · UEL +20.0%
+  · NICCOPAR +20.0%
+  · FISCHER +19.9%
+  · HIRECT +19.4%
+  · UJINPHARMA +15.5%
+  · KALAMANDIR +15.3%
+  · JPOLYINVST +14.4%
+  · BYKE +13.9%
+  · ADROITIND +12.9%
+  · ASTEC +12.6%
+
+### Why we missed them (postmortem)
+  · not_coil_pattern: 38
+  · vol_already_elevated: 2
+  · not_in_universe: 2
+  · ema_not_stacked: 13
+  · extended_freshness_reject: 1
+  · rule_fired_but_not_emitted: 3
+
+### Patterns detected in the missed movers (for future signal generation)
+  · unknown: 39
+  · wyckoff-accumulation: 16
+  · vcp: 3
+
+### Engine health
+  · ⚠EMPTY trading-journal: age 23.6h, rows 0
+  · ✓ master-setups: age 23.7h, rows 15
+  · ⚠EMPTY money-printer: age 23.7h, rows 0
+  · ✓ mtf-harmonic: age 23.7h, rows 1
+  · ✓ ichimoku-cloud: age 23.7h, rows 11
+  · ⚠EMPTY nifty-bias: age 23.7h, rows 0
+  · ✓ harmonic: age 23.7h, rows 86
+  · ✓ elliott-wave: age 23.8h, rows 16
+  · ✓ sector-rotation: age 23.6h, rows 13
+  · ✓ high-quality-setups: age 23.7h, rows 116
+  · ✓ pro-edge: age 9.3h, rows 5
+  · ✓ vp-fib: age 23.7h, rows 239
+  · ✓ miss-analysis: age -0.0h, rows 119
+  · ✓ gainer-postmortem: age -0.0h, rows 60
+
+### Per-source WR (last 7d closed trades)
+  · WEEKLY-PICK: 3 trades, WR 33.3%, avgRet -2.96%
+  · ICHIMOKU: 2 trades, WR 50%, avgRet +4.62%
+  · CHART-PATTERN: 2 trades, WR 0%, avgRet -3.73%
+
+### Tunes applied: 0
+
+### Step outcomes
+  ✓ miss-analysis: 0/119 caught (0%) · 10.4s
+  ✓ gainer-postmortem: 3/60 would've been caught with tuning · 0.2s
+  ✓ pattern-learner: 103 new fingerprints (store 103) · 7.7s
+  ✓ self-improve: 15 strategy overrides · +1 new adjustments · 0.2s
+  ✓ daily-core-improvise: 0 tunes applied · WR 48.25% · MASTER 15 · MP 0 · 0.0s
+  ✓ engine-health: 11 fresh · 0 stale · 3 empty · 0 missing · 0.0s
+
+**Total elapsed:** 18.6s
