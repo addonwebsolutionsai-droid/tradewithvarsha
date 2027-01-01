@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2027-01-01T10:01:47.864Z",
+  "lastRunAt": "2027-01-01T15:14:24.649Z",
   "overrides": {
     "oi-flow": {
       "minConfluence": 2
@@ -44,10 +44,18 @@
       "minScore": 60
     },
     "CHART-PATTERN": {
-      "minScore": 65
+      "minScore": 70
     }
   },
   "adjustments": [
+    {
+      "ts": "2027-01-01T15:14:24.747Z",
+      "strategy": "CHART-PATTERN",
+      "metric": "minScore",
+      "from": 65,
+      "to": 70,
+      "reason": "PAPER-BOOK wr 25% over 8 closed — raised score bar (cap 85)"
+    },
     {
       "ts": "2026-12-31T14:48:34.614Z",
       "strategy": "CHART-PATTERN",
@@ -439,14 +447,6 @@
       "from": 90,
       "to": 87,
       "reason": "MISS-DIGEST auto-apply: 10 misses attributed to not_in_universe — relaxed"
-    },
-    {
-      "ts": "2026-09-06T16:33:51.091Z",
-      "strategy": "PRO-EDGE",
-      "metric": "minScore",
-      "from": 87,
-      "to": 90,
-      "reason": "PAPER-BOOK wr 33% over 18 closed — raised score bar"
     }
   ],
   "lastPerf": {
